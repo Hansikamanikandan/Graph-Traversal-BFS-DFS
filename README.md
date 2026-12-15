@@ -1,19 +1,17 @@
 # 🌐 Graph Traversal — BFS & DFS
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=20D6B5&center=true&vCenter=true&width=650&lines=Exploring+Graphs+with+C%2B%2B;Breadth-First+Search+%7C+BFS;Depth-First+Search+%7C+DFS;One+Graph.+Two+Traversal+Strategies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=2500\&pause=900\&color=20D6B5\&center=true\&vCenter=true\&width=650\&lines=Exploring+Graphs+with+C%2B%2B;Breadth-First+Search+%7C+BFS;Depth-First+Search+%7C+DFS;One+Graph.+Two+Traversal+Strategies)." alt="Animated typing introduction" />
-\</p>
+![Animated Introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=20D6B5&center=true&vCenter=true&width=650&lines=Exploring+Graphs+with+C%2B%2B;Breadth-First+Search+%7C+BFS;Depth-First+Search+%7C+DFS;One+Graph.+Two+Traversal+Strategies)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/LANGUAGE-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/LANGUAGE-C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CONCEPT-GRAPH%20THEORY-0D9488?style=for-the-badge](https://img.shields.io/badge/CONCEPT-GRAPH%20THEORY-0D9488?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/ALGORITHMS-BFS%20%26%20DFS-20D6B5?style=for-the-badge](https://img.shields.io/badge/ALGORITHMS-BFS%20%26%20DFS-20D6B5?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/DOMAIN-DATA%20STRUCTURES-334155?style=for-the-badge](https://img.shields.io/badge/DOMAIN-DATA%20STRUCTURES-334155?style=for-the-badge)" />
-\</p>
+<p align="center">
 
-\<p align="center">
-&#x20; \<i>Understanding how computers explore connections, one vertex at a time.\</i>
-\</p>
+![C++](https://img.shields.io/badge/LANGUAGE-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Graph Theory](https://img.shields.io/badge/CONCEPT-GRAPH%20THEORY-0D9488?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/ALGORITHMS-BFS%20%26%20DFS-20D6B5?style=for-the-badge)
+![Data Structures](https://img.shields.io/badge/DOMAIN-DATA%20STRUCTURES-334155?style=for-the-badge)
+
+*Understanding how computers explore connections, one vertex at a time.*
+
+</p>
 
 ---
 
@@ -46,13 +44,13 @@ The project helps build an understanding of graph structures, traversal logic, v
 
 A **graph** is a non-linear data structure consisting of:
 
-| Component        | Meaning                                 |
-| ---------------- | --------------------------------------- |
-| Vertex (Node)    | An individual element in a graph        |
-| Edge             | A connection between two vertices       |
-| Directed Graph   | Edges have a specific direction         |
-| Undirected Graph | Edges have no direction                 |
-| Weighted Graph   | Edges carry associated costs or weights |
+| Component | Meaning |
+|---|---|
+| Vertex (Node) | An individual element in a graph |
+| Edge | A connection between two vertices |
+| Directed Graph | Edges have a specific direction |
+| Undirected Graph | Edges have no direction |
+| Weighted Graph | Edges carry associated costs or weights |
 
 ### Example Graph
 
@@ -73,6 +71,8 @@ flowchart TD
 ```
 
 The graph contains six vertices and five edges.
+
+---
 
 ## 🔵 1. Breadth-First Search (BFS)
 
@@ -110,21 +110,18 @@ flowchart TD
 
 **Traversal order:** `A → B → C → D → E → F`
 
-\<details>
-\<summary>📋 Understand the BFS queue progression\</summary>
+### 📋 BFS Queue Progression
 
-| Step | Operation | Queue   |
-| ---- | --------- | ------- |
-| 1    | Visit A   | B, C    |
-| 2    | Visit B   | C, D, E |
-| 3    | Visit C   | D, E, F |
-| 4    | Visit D   | E, F    |
-| 5    | Visit E   | F       |
-| 6    | Visit F   | Empty   |
+| Step | Operation | Queue |
+|---|---|---|
+| 1 | Visit A | B, C |
+| 2 | Visit B | C, D, E |
+| 3 | Visit C | D, E, F |
+| 4 | Visit D | E, F |
+| 5 | Visit E | F |
+| 6 | Visit F | Empty |
 
 *This is an illustrative example assuming neighbors are processed in the displayed left-to-right order.*
-
-\</details>
 
 ### Where BFS Is Useful
 
@@ -172,21 +169,18 @@ flowchart TD
 
 **Traversal order:** `A → B → D → E → C → F`
 
-\<details>
-\<summary>📋 Understand the DFS exploration\</summary>
+### 📋 DFS Exploration
 
-| Step | Action                    |
-| ---- | ------------------------- |
-| 1    | Start at A                |
-| 2    | Explore B                 |
-| 3    | Go deeper to D            |
-| 4    | Backtrack and explore E   |
-| 5    | Return to A and explore C |
-| 6    | Visit F                   |
+| Step | Action |
+|---|---|
+| 1 | Start at A |
+| 2 | Explore B |
+| 3 | Go deeper to D |
+| 4 | Backtrack and explore E |
+| 5 | Return to A and explore C |
+| 6 | Visit F |
 
-*This is an illustrative traversal assuming the displayed neighbor order.*
-
-\</details>
+*This is an illustrative traversal assuming the displayed neighbor-processing order.*
 
 ### Where DFS Is Useful
 
@@ -201,43 +195,52 @@ flowchart TD
 
 ## ⚖️ BFS vs DFS — Comparison
 
-| Feature        | BFS                                 | DFS                                 |
-| -------------- | ----------------------------------- | ----------------------------------- |
-| Full Form      | Breadth-First Search                | Depth-First Search                  |
-| Approach       | Level by level                      | Depth by depth                      |
-| Data Structure | Queue                               | Stack / Recursion                   |
-| Processing     | FIFO                                | LIFO                                |
-| Shortest Path  | Yes, for unweighted graphs          | Not guaranteed                      |
-| Memory         | Can use more memory for wide graphs | Depends on depth and implementation |
-| Common Uses    | Minimum-hop paths                   | Cycle detection and backtracking    |
+| Feature | BFS | DFS |
+|---|---|---|
+| Full Form | Breadth-First Search | Depth-First Search |
+| Approach | Level by level | Depth by depth |
+| Data Structure | Queue | Stack / Recursion |
+| Processing | FIFO | LIFO |
+| Shortest Path | Yes, for unweighted graphs | Not guaranteed |
+| Memory | Can use more memory for wide graphs | Depends on depth and implementation |
+| Common Uses | Minimum-hop paths | Cycle detection and backtracking |
+
+---
 
 ## 🧠 Algorithm Flow
+
+The following flowchart illustrates how the two traversal algorithms proceed from the same graph representation.
 
 ```mermaid
 flowchart TD
     S([Start]) --> G[Create or represent graph]
     G --> V[Initialize visited tracking]
     V --> Q{Choose traversal}
+
     Q -->|BFS| B[Insert start vertex into Queue]
     Q -->|DFS| D[Explore using Stack or Recursion]
+
     B --> B1[Visit vertex and enqueue unvisited neighbors]
     B1 --> B2{Queue empty?}
     B2 -->|No| B1
     B2 -->|Yes| E([Traversal Complete])
+
     D --> D1[Visit unvisited neighbor]
     D1 --> D2{More reachable neighbors?}
     D2 -->|Yes| D1
     D2 -->|No| E
 ```
 
+---
+
 ## ⏱️ Time and Space Complexity
 
 For a graph represented using an **adjacency list**, the typical complexity of BFS and DFS is:
 
-| Complexity      | BFS      | DFS      |
-| --------------- | -------- | -------- |
-| Time            | O(V + E) | O(V + E) |
-| Auxiliary Space | O(V)     | O(V)     |
+| Complexity | BFS | DFS |
+|---|---|---|
+| Time | O(V + E) | O(V + E) |
+| Auxiliary Space | O(V) | O(V) |
 
 Where:
 
@@ -256,7 +259,7 @@ Graph traversal is not limited to academic exercises. It forms the foundation of
 
 ### 1. Social Networking
 
-\<text>Friends, followers, and connections can be represented as graph relationships.\</text>
+Friends, followers, and connections can be represented as graph relationships.
 
 BFS can explore connections by levels, such as finding people within two connection steps.
 
@@ -264,7 +267,7 @@ BFS can explore connections by levels, such as finding people within two connect
 
 Road networks can be represented as graphs.
 
-BFS can find a path with the fewest edges in an unweighted graph. Real navigation systems generally need weighted shortest-path algorithms such as Dijkstra's algorithm or A\*.
+BFS can find a path with the fewest edges in an unweighted graph. Real navigation systems generally need weighted shortest-path algorithms such as Dijkstra's algorithm or A*.
 
 ### 3. Web Crawling
 
@@ -294,22 +297,22 @@ BFS can find a minimum-move solution in an unweighted state graph, while DFS can
 
 ## 🛠️ Technology Stack
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Data_Structures-0D9488?style=flat-square](https://img.shields.io/badge/Data_Structures-0D9488?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Graph_Theory-14B8A6?style=flat-square](https://img.shields.io/badge/Graph_Theory-14B8A6?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Queue\_%26_Stack-334155?style=flat-square](https://img.shields.io/badge/Queue_%26_Stack-334155?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Algorithms-7C3AED?style=flat-square](https://img.shields.io/badge/Algorithms-7C3AED?style=flat-square)" />
-\</p>
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Data Structures](https://img.shields.io/badge/Data_Structures-0D9488?style=flat-square)
+![Graph Theory](https://img.shields.io/badge/Graph_Theory-14B8A6?style=flat-square)
+![Queue and Stack](https://img.shields.io/badge/Queue_%26_Stack-334155?style=flat-square)
+![Algorithms](https://img.shields.io/badge/Algorithms-7C3AED?style=flat-square)
 
-| Technology / Concept | Purpose                              |
-| -------------------- | ------------------------------------ |
-| C++                  | Programming language                 |
-| Graph Theory         | Models relationships and connections |
-| Queue                | Supports BFS traversal               |
-| Stack / Recursion    | Supports DFS traversal               |
-| Visited Tracking     | Prevents repeated vertex processing  |
-| Graph Representation | Stores vertices and edges            |
+| Technology / Concept | Purpose |
+|---|---|
+| C++ | Programming language |
+| Graph Theory | Models relationships and connections |
+| Queue | Supports BFS traversal |
+| Stack / Recursion | Supports DFS traversal |
+| Visited Tracking | Prevents repeated vertex processing |
+| Graph Representation | Stores vertices and edges |
+
+---
 
 ## 📁 Project Structure
 
@@ -324,6 +327,8 @@ Graph-Traversal-BFS-DFS/
 ```
 
 *Update this structure to match the actual filenames in the repository.*
+
+---
 
 ## 🚀 Learning Outcomes
 
@@ -356,21 +361,18 @@ Through this project, I aim to strengthen my understanding of:
 
 Second-Year B.E. Computer Science and Engineering Student
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/Hansikamanikandan](https://github.com/Hansikamanikandan)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Hansikamanikandan-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Hansikamanikandan-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL\@example.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-0D9488?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-0D9488?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Hansikamanikandan-181717?style=for-the-badge&logo=github)](https://github.com/Hansikamanikandan)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-0D9488?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
 
 ---
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:14B8A6,100:08111F&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D9488,50:14B8A6,100:08111F\&height=120\&section=footer)" width="100%" /> \</p>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:14B8A6,100:08111F&height=120&section=footer)
 
-\<p align="center">   \<b>Beyond syntax. Focused on systems, solutions, and scale.\</b> \</p>
+<p align="center">
 
-\<p align="center">
-&#x20; ⭐ If you find this project useful, consider giving it a star!
-\</p>
+**Beyond syntax. Focused on systems, solutions, and scale.**
+
+⭐ If you find this project useful, consider giving it a star!
+
+</p>
